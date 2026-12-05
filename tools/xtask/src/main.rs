@@ -61,6 +61,9 @@ mod i18n;
 use arke_notes as notes;
 
 fn root() -> PathBuf {
+    if let Some(root) = std::env::var_os("ARKE_XTASK_ROOT").filter(|root| !root.is_empty()) {
+        return PathBuf::from(root);
+    }
     // tools/xtask -> workspace root
     Path::new(env!("CARGO_MANIFEST_DIR"))
         .ancestors()

@@ -154,6 +154,10 @@ jobs:
           CHANNEL: ${{ needs.test.outputs.channel }}
           NUMBER: ${{ needs.test.outputs.number }}
         run: |
+          if [ -z "$MINISIGN_SECRET_KEY" ]; then
+            echo "Release artifacts are ready for local signing."
+            exit 0
+          fi
           args=("$CHANNEL")
           if [ -n "$NUMBER" ]; then args+=(--number "$NUMBER"); fi
           xtask-bin/xtask.exe publish "${args[@]}" --prebuilt
