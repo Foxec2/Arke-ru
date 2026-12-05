@@ -5,7 +5,7 @@
 <p align="center"><b>Файловый менеджер Arke для Windows с русским интерфейсом.</b></p>
 
 <p align="center">
-  <a href="https://github.com/Foxec7/Arke-ru/releases/latest"><b>Скачать последнюю версию</b></a><br>
+  <a href="https://github.com/Foxec2/Arke-ru/releases/latest"><b>Скачать последнюю версию</b></a><br>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4" alt="Windows 10 and 11">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-blue" alt="AGPL-3.0"></a>
 </p>
@@ -231,7 +231,7 @@ Run `arke --bench index` to measure the index on your machine.
 
 ## Install
 
-Download from [Releases](https://github.com/Foxec7/Arke-ru/releases). Both downloads are the same
+Download from [Releases](https://github.com/Foxec2/Arke-ru/releases). Both downloads are the same
 Arke, with the same features and updates, and both keep settings in `%APPDATA%\Arke`:
 
 - **Portable**, `arke-<version>.exe`: a single exe with no runtime that runs from any folder. Nothing
