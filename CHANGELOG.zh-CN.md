@@ -2,6 +2,12 @@
 
 由 `cargo xtask version` 根据 `.changeset/` 中的文件生成；英文版是 [CHANGELOG.md](CHANGELOG.md)。
 
+## 0.11.3 (2026-12-05)
+
+### 俄语界面
+
+- 添加俄语界面和安装程序翻译。Arke-ru 的签名更新由 Arke-ru 仓库发布。
+
 ## 0.11.2 (2026-12-04)
 
 ### 修复

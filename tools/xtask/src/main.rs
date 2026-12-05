@@ -805,8 +805,8 @@ fn prebuilt(args: &[String]) -> Result<(String, Vec<PathBuf>)> {
     Ok((version, packaged))
 }
 
-/// Publishes to GitHub Releases: creates the v<version> release (RC and nightly marked as
-/// pre-release) and uploads each exe with its .sha256, then the license texts.
+/// Publishes to GitHub Releases after uploading all assets to a draft. RC and nightly builds
+/// are marked as pre-releases.
 fn cmd_publish(args: &[String]) -> Result<()> {
     let repo = releases_repo();
     ensure!(
@@ -861,9 +861,10 @@ fn cmd_publish(args: &[String]) -> Result<()> {
     uploads.push((root().join("dist").join(LICENSES), LICENSES.to_owned()));
     let body = serde_json::json!({
         "tag_name": format!("v{version}"),
-        "name": format!("Arke {version}"),
+        "name": format!("Arke-ru {version}"),
         "body": notes,
         "prerelease": channel != "stable",
+        "draft": true,
     });
     let created = curl(&[
         "-sS",
@@ -899,15 +900,35 @@ fn cmd_publish(args: &[String]) -> Result<()> {
         .with_context(|| format!("uploading {}", file.display()))?;
         println!("uploaded {name}");
     }
+    let published = curl(&[
+        "-sS",
+        "-X",
+        "PATCH",
+        "-H",
+        &format!("Authorization: Bearer {token}"),
+        "-H",
+        "Accept: application/vnd.github+json",
+        &format!("https://api.github.com/repos/{repo}/releases/{id}"),
+        "-d",
+        r#"{"draft":false}"#,
+    ])
+    .with_context(|| format!("publishing release v{version} on {repo}"))?;
+    let published: serde_json::Value =
+        serde_json::from_str(&published).context("reading the published release response")?;
+    ensure!(
+        published["draft"].as_bool() == Some(false),
+        "release is still a draft"
+    );
     println!(
         "published: {}",
-        release["html_url"].as_str().unwrap_or_default()
+        published["html_url"].as_str().unwrap_or_default()
     );
     Ok(())
 }
 
 fn curl(args: &[&str]) -> Result<String> {
     let out = Command::new("curl.exe")
+        .arg("--fail-with-body")
         .args(args)
         .output()
         .context("curl")?;

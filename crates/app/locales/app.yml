@@ -819,7 +819,7 @@ filter.contents_desc:
   es: "Busca texto dentro de los archivos, incluidos PDF y documentos de Office, si se escribe después de content:"
   pt-BR: "Encontra texto dentro de arquivos, inclusive PDFs e documentos do Office, digitado após content:"
   ja: "content: の後に入力すると、PDF や Office ドキュメントを含むファイル内のテキストを検索します"
-  ru: "Введите текст после content:. Arke ищет в файлах, в том числе PDF и документах Office."
+  ru: "Введите текст запроса после «content:». Arke ищет в файлах, в том числе в PDF и документах Office."
 search.content_match:
   en: "Content match: %{line}"
   zh-TW: "內容符合：%{line}"

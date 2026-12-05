@@ -13,7 +13,8 @@
 ## Установка и русский язык
 
 - На ПК с Intel или AMD скачайте файл `arke-<версия>-setup.exe` на странице релиза. Для Windows на ARM выберите `arke-<версия>-arm64-setup.exe`. Одноимённые файлы без окончания `-setup` запускаются без установки.
-- На русской Windows приложение выбирает русский интерфейс автоматически. Его также можно включить вручную в настройках оформления, в пункте **Язык → Русский**.
+- Если Arke уже запущен, закройте его перед установкой русской сборки.
+- На русской Windows приложение выбирает русский интерфейс автоматически. Его также можно включить вручную в **Настройки → Внешний вид → Язык → Русский**.
 - Проверка обновлений доступна в **Настройки → О программе**. Сборка Arke-ru получает обновления из этого репозитория.
 
 Arke-ru основан на Arke от Koimsurai. Русская локализация добавлена 5 декабря 2026 года. Исходный код распространяется по GNU AGPL v3. [Проект Arke](https://github.com/Koimsurai/Arke) · [Лицензия](LICENSE)
@@ -177,7 +178,7 @@ Arke was featured in [Ruan Yifeng's tech weekly #420](https://www.ruanyifeng.com
   turn on "Win+E and the File Explorer icon open Arke too".
 - Screen reader support, x64 and ARM64 builds (both tested on real hardware),
   taskbar jump list, safe USB eject, system tray, settings backup. English, Simplified and
-  Traditional Chinese, Japanese, German, Spanish and Brazilian Portuguese (corrections to the
+  Traditional Chinese, Japanese, German, Spanish, Brazilian Portuguese and Russian (corrections to the
   wording are welcome in issues).
 
 *Experimental* features are covered by automated tests and local test servers but not yet widely
@@ -230,7 +231,7 @@ Run `arke --bench index` to measure the index on your machine.
 
 ## Install
 
-Download from [Releases](https://github.com/Koimsurai/Arke/releases). Both downloads are the same
+Download from [Releases](https://github.com/Foxec7/Arke-ru/releases). Both downloads are the same
 Arke, with the same features and updates, and both keep settings in `%APPDATA%\Arke`:
 
 - **Portable**, `arke-<version>.exe`: a single exe with no runtime that runs from any folder. Nothing
