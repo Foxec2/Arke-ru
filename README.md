@@ -1,16 +1,22 @@
 <p align="center"><img src="crates/app/assets/brand/arke.svg" width="96" alt="Arke logo"></p>
 
-<h1 align="center">Arke</h1>
+<h1 align="center">Arke-ru</h1>
 
-<p align="center"><b>A file explorer for Windows that never freezes.</b><br>
-GPU-rendered, written in Rust, one small exe.</p>
+<p align="center"><b>Файловый менеджер Arke для Windows с русским интерфейсом.</b></p>
 
 <p align="center">
-  <a href="https://github.com/Koimsurai/Arke/releases"><img src="https://img.shields.io/github/v/release/Koimsurai/Arke?label=download" alt="Latest release"></a>
-  <a href="https://github.com/Koimsurai/Arke/actions/workflows/ci.yml"><img src="https://github.com/Koimsurai/Arke/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/Foxec7/Arke-ru/releases/latest"><b>Скачать последнюю версию</b></a><br>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4" alt="Windows 10 and 11">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-blue" alt="AGPL-3.0"></a>
 </p>
+
+## Установка и русский язык
+
+- На ПК с Intel или AMD скачайте файл `arke-<версия>-setup.exe` на странице релиза. Для Windows на ARM выберите `arke-<версия>-arm64-setup.exe`. Одноимённые файлы без окончания `-setup` запускаются без установки.
+- На русской Windows приложение выбирает русский интерфейс автоматически. Его также можно включить вручную в настройках оформления, в пункте **Язык → Русский**.
+- Проверка обновлений доступна в **Настройки → О программе**. Сборка Arke-ru получает обновления из этого репозитория.
+
+Arke-ru основан на Arke от Koimsurai. Русская локализация добавлена 5 декабря 2026 года. Исходный код распространяется по GNU AGPL v3. [Проект Arke](https://github.com/Koimsurai/Arke) · [Лицензия](LICENSE)
 
 <p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a></p>
 

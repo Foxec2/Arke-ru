@@ -98,6 +98,7 @@ RestartApplications=no
 
 [Languages]
 Name: "en"; MessagesFile: "compiler:Default.isl"
+Name: "ru"; MessagesFile: "compiler:Languages\Russian.isl"
 #if ZhTw
 Name: "zhtw"; MessagesFile: "compiler:Languages\ChineseTraditional.isl"
 #endif
@@ -108,9 +109,11 @@ Name: "zhcn"; MessagesFile: "compiler:Languages\ChineseSimplified.isl"
 [Messages]
 ; The tasks page starts the install (no Ready page), and its button says so.
 en.SelectTasksLabel2=Select the additional tasks you would like Setup to perform while installing [name], then click Install.
+ru.SelectTasksLabel2=Выберите дополнительные задачи для установки [name] и нажмите «Установить».
 
 [CustomMessages]
 en.KeepSettings=Keep your Arke settings, pinned folders and workspaces for next time?
+ru.KeepSettings=Сохранить настройки Arke, закреплённые папки и рабочие пространства для следующей установки?
 #if ZhTw
 zhtw.KeepSettings=要保留 Arke 的設定、釘選的資料夾和工作區，下次安裝時繼續使用嗎？
 #endif
